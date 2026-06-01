@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nombre del Proyecto – SECTEI</title>
+
+  <!-- Fuentes institucionales -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- SISDAI CSS base -->
+  <link rel="stylesheet" href="assets/css/sisdai.min.css">
+
+  <!-- Estilos institucionales SECTEI -->
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+
+  <!-- ===================== HEADER INSTITUCIONAL ===================== -->
+  <nav class="navbar" aria-label="Navegación principal">
+    <div class="navbar__logos">
+      <a href="https://www.cdmx.gob.mx/" target="_blank" rel="noopener" aria-label="Ciudad de México">
+        <img src="assets/img/logos/Logo_CDMX.png" alt="Ciudad de México" class="navbar__logo">
+      </a>
+      <a href="https://www.sectei.cdmx.gob.mx/" target="_blank" rel="noopener" aria-label="Secretaría de Educación, Ciencia, Tecnología e Innovación">
+        <img src="assets/img/logos/Logo_Dependencia.png"
+             alt="Secretaría de Educación, Ciencia, Tecnología e Innovación"
+             class="navbar__logo">
+      </a>
+    </div>
+
+    <ul class="navbar__nav">
+      <!-- Duplica estos <li> para agregar secciones -->
+      <li><a href="#" class="activo">Inicio</a></li>
+      <li><a href="#">Sección 1</a></li>
+      <li><a href="#">Sección 2</a></li>
+      <!-- Botón de acción principal -->
+      <li><a href="#" class="btn-accion">+ Acción</a></li>
+    </ul>
+  </nav>
+  <!-- =============================================================== -->
+
+
+  <main class="contenedor">
+
+    <!-- === HERO / ENCABEZADO DE PÁGINA === -->
+    <section class="hero" aria-labelledby="titulo-sitio">
+      <h1 class="hero__titulo" id="titulo-sitio">Nombre del Proyecto</h1>
+      <p class="hero__subtitulo">
+        Descripción breve del sitio o herramienta. Explica qué información
+        presenta y a quién va dirigida.
+      </p>
+    </section>
+
+
+    <!-- === KPIs / INDICADORES RÁPIDOS (opcional) ===
+         Elimina esta sección si no necesitas métricas de resumen.
+    ================================================== -->
+    <section aria-label="Indicadores">
+      <div class="grid-kpis">
+        <div class="kpi">
+          <div class="kpi__valor">—</div>
+          <div class="kpi__etiqueta">Indicador 1</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi__valor">—</div>
+          <div class="kpi__etiqueta">Indicador 2</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi__valor">—</div>
+          <div class="kpi__etiqueta">Indicador 3</div>
+        </div>
+        <div class="kpi">
+          <div class="kpi__valor">—</div>
+          <div class="kpi__etiqueta">Indicador 4</div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- === NAVEGACIÓN POR TARJETAS ===
+         Cada <a class="tarjeta-nav"> es un enlace a una sección del sitio.
+         Duplica el bloque para agregar más destinos.
+    ==================================== -->
+    <section aria-labelledby="titulo-secciones">
+      <h2 class="seccion__titulo" id="titulo-secciones">Secciones</h2>
+      <div class="grid-nav">
+
+        <a class="tarjeta-nav" href="#">
+          <span class="tarjeta-nav__icono">🗺️</span>
+          <span class="tarjeta-nav__titulo">Sección 1</span>
+          <span class="tarjeta-nav__desc">
+            Descripción breve de esta sección y qué puede encontrar el usuario aquí.
+          </span>
+        </a>
+
+        <a class="tarjeta-nav" href="#">
+          <span class="tarjeta-nav__icono">📊</span>
+          <span class="tarjeta-nav__titulo">Sección 2</span>
+          <span class="tarjeta-nav__desc">
+            Descripción breve de esta sección y qué puede encontrar el usuario aquí.
+          </span>
+        </a>
+
+        <a class="tarjeta-nav" href="#">
+          <span class="tarjeta-nav__icono">📝</span>
+          <span class="tarjeta-nav__titulo">Sección 3</span>
+          <span class="tarjeta-nav__desc">
+            Descripción breve de esta sección y qué puede encontrar el usuario aquí.
+          </span>
+        </a>
+
+      </div>
+    </section>
+
+
+    <hr class="separador">
+
+
+    <!-- === REFERENCIA DE BOTONES ===
+         Muestra todos los estilos de botón disponibles.
+         Elimina esta sección en el proyecto final.
+    ================================== -->
+    <section aria-labelledby="titulo-botones">
+      <h2 class="seccion__titulo" id="titulo-botones">Botones disponibles</h2>
+      <p style="font-size:.85rem; color:var(--color-texto-suave); margin-bottom:.75rem;">
+        Usa las clases <code>.btn</code> + modificador en cualquier
+        <code>&lt;a&gt;</code>, <code>&lt;button&gt;</code> o <code>&lt;input type="submit"&gt;</code>.
+      </p>
+
+      <div class="seccion-botones">
+        <button class="btn btn-primario">Primario</button>
+        <button class="btn btn-secundario">Secundario</button>
+        <button class="btn btn-acento">Acento</button>
+        <button class="btn btn-ghost">Ghost</button>
+      </div>
+
+      <div class="seccion-botones" style="margin-top:.5rem;">
+        <a href="#" class="btn btn-primario">Enlace primario</a>
+        <a href="#" class="btn btn-secundario">Enlace secundario</a>
+        <a href="#" class="btn btn-acento">Enlace acento</a>
+        <a href="#" class="btn btn-ghost">Enlace ghost</a>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ===================== FOOTER INSTITUCIONAL ===================== -->
+  <footer class="footer">
+    Secretaría de Educación, Ciencia, Tecnología e Innovación &mdash;
+    Ciudad de México &bull; <a href="#" style="color:inherit;">Aviso de privacidad</a>
+  </footer>
+  <!-- =============================================================== -->
+
+</body>
+</html>

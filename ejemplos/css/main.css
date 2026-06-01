@@ -1,0 +1,289 @@
+/* =====================================================
+   Estilos globales – eventosSECTEI
+   Capa sobre sisdai-css (@centrogeomx/sisdai-css)
+   ===================================================== */
+
+/* --- Paleta de marca SECTEI (sobreescribe perfil sisdai) --- */
+:root {
+  --color-primario-4:       #5e1730;
+  --color-primario-3:       #7d1f3c;
+  --color-primario-2:       #b05070;
+  --color-primario-1:       #c88098;
+
+  --color-secundario-12:    #2a0d18;
+  --color-secundario-11:    #2a0d18;
+  --color-secundario-11-rgb: 42, 13, 24;
+  --color-secundario-10:    #3d1225;
+  --color-secundario-9:     #5a1b36;
+  --color-secundario-8:     #a0294f;
+  --color-secundario-7:     #c05070;
+  --color-secundario-6:     #d08090;
+  --color-secundario-5:     #e0a0b0;
+  --color-secundario-4:     #f5d8e0;
+  --color-secundario-3:     #faeaee;
+  --color-secundario-2:     #fdf5f7;
+  --color-secundario-1:     #fff8fa;
+
+  /* Alias semánticos del proyecto */
+  --color-primario:    var(--color-primario-3);
+  --color-secundario:  var(--color-secundario-8);
+  --color-acento:      #c8943a;
+  --color-fondo:       #f5f7fa;
+  --color-superficie:  #ffffff;
+  --color-texto:       var(--texto-primario);
+  --color-texto-suave: var(--color-neutro-4);
+  --color-borde:       var(--borde);
+  --radio:             8px;
+  --sombra:            0 2px 8px rgba(0,0,0,.08);
+}
+
+body {
+  background: var(--color-fondo);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* --- Navbar ----------------------------------------- */
+.navbar {
+  background: var(--color-superficie);
+  padding: 0 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 72px;
+  box-shadow: 0 2px 6px rgba(0,0,0,.08);
+  border-bottom: 1px solid var(--color-borde);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar__logos {
+  display: flex;
+  align-items: center;
+}
+
+.navbar__logo {
+  height: 48px;
+  display: block;
+}
+
+.navbar__nav {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  list-style: none;
+}
+
+.navbar__nav a {
+  color: var(--color-texto);
+  text-decoration: none;
+  font-size: .9rem;
+  transition: color .2s;
+}
+
+.navbar__nav a:hover,
+.navbar__nav a.activo {
+  color: var(--color-primario);
+  border-bottom: 2px solid var(--color-primario);
+  padding-bottom: 2px;
+}
+
+.btn-registrar {
+  background: var(--color-primario);
+  color: #fff !important;
+  padding: .45rem 1.1rem;
+  border-radius: var(--radio);
+  font-weight: 600;
+  border-bottom: none !important;
+  transition: background .2s;
+}
+
+.btn-registrar:hover {
+  background: var(--color-primario-4);
+  color: #fff !important;
+}
+
+/* --- Contenedor principal --------------------------- */
+.contenedor {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+  flex: 1;
+}
+
+/* --- Encabezado de página --------------------------- */
+.encabezado-pagina {
+  margin-bottom: 2rem;
+}
+
+.encabezado-pagina h1 {
+  font-size: 1.75rem;
+  color: var(--color-primario);
+}
+
+.encabezado-pagina p {
+  color: var(--color-texto-suave);
+  margin-top: .4rem;
+}
+
+/* --- Tarjetas --------------------------------------- */
+.tarjeta {
+  background: var(--color-superficie);
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio);
+  padding: 1.5rem;
+  box-shadow: var(--sombra);
+}
+
+/* --- Grid de tarjetas de navegación ----------------- */
+.grid-nav {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.25rem;
+  margin-top: 2rem;
+}
+
+.tarjeta-nav {
+  background: var(--color-superficie);
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio);
+  padding: 2rem 1.5rem;
+  text-align: center;
+  text-decoration: none;
+  color: var(--color-texto);
+  box-shadow: var(--sombra);
+  transition: transform .2s, box-shadow .2s, border-color .2s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: .75rem;
+}
+
+.tarjeta-nav:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0,0,0,.12);
+  border-color: var(--color-secundario);
+}
+
+.tarjeta-nav__icono {
+  font-size: 2.5rem;
+}
+
+.tarjeta-nav__titulo {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--color-primario);
+}
+
+.tarjeta-nav__desc {
+  font-size: .85rem;
+  color: var(--color-texto-suave);
+}
+
+/* --- KPIs / indicadores ----------------------------- */
+.grid-kpis {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.kpi {
+  background: var(--color-superficie);
+  border: 1px solid var(--color-borde);
+  border-radius: var(--radio);
+  padding: 1.25rem 1.5rem;
+  box-shadow: var(--sombra);
+}
+
+.kpi__valor {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--color-primario);
+  line-height: 1;
+}
+
+.kpi__etiqueta {
+  font-size: .8rem;
+  color: var(--color-texto-suave);
+  margin-top: .4rem;
+  text-transform: uppercase;
+  letter-spacing: .5px;
+}
+
+.kpi__subvalor {
+  font-size: .78rem;
+  color: var(--color-texto-suave);
+  margin-top: .25rem;
+}
+
+/* --- Botones (integra clases sisdai: .boton) -------- */
+.btn,
+.boton {
+  display: inline-block;
+  padding: .55rem 1.25rem;
+  border-radius: var(--radio);
+  font-size: .9rem;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: background .2s, opacity .2s;
+  text-decoration: none;
+}
+
+.btn-primario,
+.boton-primario {
+  background: var(--color-primario);
+  color: #fff;
+}
+
+.btn-primario:hover,
+.boton-primario:hover { background: var(--color-primario-4); color: #fff; }
+
+.btn-secundario,
+.boton-secundario {
+  background: transparent;
+  color: var(--color-secundario);
+  border: 1px solid var(--color-secundario);
+}
+
+.btn-secundario:hover,
+.boton-secundario:hover {
+  background: var(--color-secundario);
+  color: #fff;
+}
+
+/* --- Footer ----------------------------------------- */
+footer {
+  text-align: center;
+  padding: 1rem;
+  font-size: .8rem;
+  color: var(--color-texto-suave);
+  border-top: 1px solid var(--color-borde);
+  margin-top: auto;
+}
+
+/* --- Utilidades ------------------------------------- */
+.cargando {
+  text-align: center;
+  color: var(--color-texto-suave);
+  padding: 2rem;
+}
+
+.error-msg {
+  color: var(--color-error-3);
+  background: var(--fondo-error);
+  border: 1px solid var(--borde-error);
+  border-radius: var(--radio);
+  padding: .75rem 1rem;
+  font-size: .9rem;
+}
+
+@media (max-width: 600px) {
+  .navbar { padding: 0 1rem; height: auto; flex-wrap: wrap; gap: .5rem; padding-block: .5rem; }
+  .navbar__logo { height: 36px; }
+  .navbar__nav { gap: .75rem; }
+  .contenedor { padding: 1.25rem 1rem; }
+}
