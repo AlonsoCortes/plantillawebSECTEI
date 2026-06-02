@@ -318,15 +318,192 @@ body {
   margin-top: 1rem;
 }
 
-/* === FOOTER === */
-.footer {
-  text-align: center;
-  padding: 1.25rem 1.5rem;
-  font-size: .8rem;
-  color: var(--color-texto-suave);
-  border-top: 1px solid var(--color-borde);
+/* === FOOTER INSTITUCIONAL === */
+.footer-institucional {
+  background: #fff;
+  border-top: 4px solid var(--color-acento);
   margin-top: auto;
-  background: var(--color-superficie);
+  font-size: .875rem;
+}
+
+/* Cuerpo: grid de 4 columnas */
+.footer__cuerpo {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem 1.5rem;
+  display: grid;
+  grid-template-columns: 1.6fr 1fr 1fr 0.9fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+/* Logo al pie */
+.footer__logo-pie img {
+  max-height: 80px;
+  max-width: 100%;
+  margin-bottom: 1.25rem;
+  display: block;
+}
+
+/* Información de contacto */
+.footer__atencion {
+  margin-bottom: 1.5rem;
+}
+
+.footer__atencion p {
+  margin: 0 0 .6rem;
+  color: #444;
+  line-height: 1.5;
+}
+
+.footer__atencion a {
+  color: var(--color-primario);
+  text-decoration: none;
+}
+
+.footer__atencion a:hover {
+  text-decoration: underline;
+}
+
+/* Título de sección dentro del footer */
+.footer__titulo-seccion {
+  font-size: .95rem;
+  font-weight: 700;
+  color: var(--color-primario);
+  margin: 0 0 .9rem;
+}
+
+/* Redes sociales */
+.footer__redes {
+  display: flex;
+  gap: .5rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  flex-wrap: wrap;
+}
+
+.footer__redes a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  background: var(--color-primario);
+  color: #fff;
+  border-radius: 4px;
+  font-size: .95rem;
+  text-decoration: none;
+  transition: background .2s;
+}
+
+.footer__redes a:hover {
+  background: var(--color-primario-4);
+}
+
+/* Columnas de navegación y sitios relacionados */
+.footer__nav ul,
+.footer__relacionados ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: .45rem;
+}
+
+.footer__nav a,
+.footer__relacionados a {
+  color: #444;
+  text-decoration: none;
+  font-size: .875rem;
+  transition: color .2s;
+}
+
+.footer__nav a:hover,
+.footer__relacionados a:hover {
+  color: var(--color-primario);
+}
+
+/* Columna de banners */
+.footer__banners {
+  display: flex;
+  flex-direction: column;
+  gap: .75rem;
+}
+
+.footer__banner-item {
+  display: block;
+  border-radius: 4px;
+  overflow: hidden;
+  text-decoration: none;
+}
+
+.footer__banner-item img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 4px;
+}
+
+.footer__banner-placeholder {
+  background: var(--color-secundario-4);
+  color: var(--color-primario);
+  font-size: .8rem;
+  font-weight: 600;
+  text-align: center;
+  padding: .75rem;
+  border: 1px dashed var(--color-secundario-6);
+  border-radius: 4px;
+  min-height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Barra legal inferior */
+.footer__legal {
+  /* background: #f0f0f0; 
+  border-top: 1px solid #ddd;*/
+  padding: .75rem max(1.5rem, calc((100% - 1200px) / 2));
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+  align-items: center;
+  font-size: .78rem;
+  color: #555;
+}
+
+.footer__legal a {
+  color: #555;
+  text-decoration: none;
+}
+
+.footer__legal a:hover {
+  color: var(--color-primario);
+  text-decoration: underline;
+}
+
+/* Elementos decorativos absolutos */
+#absolute-footer {
+  position: relative;
+  height: 0;
+  pointer-events: none;
+  overflow: visible;
+}
+
+.footer-dec {
+  position: absolute;
+  bottom: 0;
+}
+
+.footer-dec--izq { left: 0; }
+.footer-dec--der { right: 0; }
+
+.footer-dec img {
+  height: 160px;
+  width: auto;
+  display: block;
 }
 
 /* === UTILIDADES === */
@@ -352,6 +529,20 @@ body {
 }
 
 /* === RESPONSIVE === */
+@media (max-width: 768px) {
+  .footer__cuerpo {
+    grid-template-columns: 1fr 1fr;
+  }
+  .footer__banners {
+    grid-column: span 2;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+  .footer__banner-item {
+    flex: 1 1 calc(50% - .375rem);
+  }
+}
+
 @media (max-width: 600px) {
   .navbar {
     padding: .5rem 1rem;
@@ -364,4 +555,14 @@ body {
   .contenedor { padding: 1.25rem 1rem; }
   .hero { padding: 1.5rem 1.25rem; }
   .hero__titulo { font-size: 1.4rem; }
+  .footer__cuerpo {
+    grid-template-columns: 1fr;
+  }
+  .footer__banners {
+    grid-column: span 1;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+  .footer-dec img { height: 100px; }
+  .footer__legal { gap: .75rem; }
 }

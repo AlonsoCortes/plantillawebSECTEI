@@ -15,6 +15,9 @@
 
   <!-- Estilos institucionales SECTEI -->
   <link rel="stylesheet" href="assets/css/main.css">
+
+  <!-- Íconos (Font Awesome 6) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 <body>
 
@@ -149,10 +152,133 @@
 
 
   <!-- ===================== FOOTER INSTITUCIONAL ===================== -->
-  <footer class="footer">
-    Secretaría de Educación, Ciencia, Tecnología e Innovación &mdash;
-    Ciudad de México &bull; <a href="#" style="color:inherit;">Aviso de privacidad</a>
+  <footer class="footer-institucional">
+
+    <!-- Cuerpo principal: 4 columnas -->
+    <div class="footer__cuerpo">
+
+      <!-- Columna 1: Logo + Contacto + Redes sociales -->
+      <div class="footer__contacto">
+        <div class="footer__logo-pie">
+          <img src="https://www.sectei.cdmx.gob.mx/themes/base/assets/images/logos/Logo_Generico_F.png"
+               alt="Ciudad de México – SECTEI"
+               onerror="this.style.opacity='0.3'">
+        </div>
+
+        <div class="footer__atencion">
+          <h3 class="footer__titulo-seccion">Atención ciudadana</h3>
+          <p>
+            <strong>Dirección:</strong><br>
+            Calle Barranca del Muerto 24<br>
+            Colonia Guadalupe Inn, Alcaldía Álvaro Obregón<br>
+            C.P. 01020, Ciudad de México
+          </p>
+          <p><strong>Teléfono:</strong><br>55 5134 0770 Ext. 1012 y 1013</p>
+          <p>
+            <strong>Correo electrónico:</strong><br>
+            <a href="mailto:atencionciudadana@sectei.cdmx.gob.mx">
+              atencionciudadana@sectei.cdmx.gob.mx
+            </a>
+          </p>
+          <p><strong>Horario:</strong><br>Lunes a Viernes de 09:00 a 15:00 h y de 16:00 a 18:00 h.</p>
+        </div>
+
+        <div>
+          <h3 class="footer__titulo-seccion">Redes sociales</h3>
+          <ul class="footer__redes">
+            <li>
+              <a href="https://www.facebook.com/sectei.cdmx" target="_blank" rel="noopener" aria-label="Facebook">
+                <i class="fab fa-facebook-f"></i>
+              </a>
+            </li>
+            <li>
+              <a href="https://x.com/sectei_cdmx" target="_blank" rel="noopener" aria-label="X / Twitter">
+                <i class="fab fa-x-twitter"></i>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.youtube.com/@SECTEICDMX" target="_blank" rel="noopener" aria-label="YouTube">
+                <i class="fab fa-youtube"></i>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.instagram.com/cdmx_sectei" target="_blank" rel="noopener" aria-label="Instagram">
+                <i class="fab fa-instagram"></i>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Columna 2: Navegación del sitio (reemplaza links según el proyecto) -->
+      <div class="footer__nav">
+        <h3 class="footer__titulo-seccion">Navegación</h3>
+        <ul>
+          <li><a href="#">Inicio</a></li>
+          <li><a href="https://www.sectei.cdmx.gob.mx/dependencia">Dependencia</a></li>
+          <li><a href="https://www.sectei.cdmx.gob.mx/comunicacion">Comunicación</a></li>
+          <li><a href="https://redecos.cdmx.gob.mx/web/">Red Ecos</a></li>
+          <li><a href="https://www.sectei.cdmx.gob.mx/convocatorias-sectei">Convocatorias</a></li>
+          <li><a href="https://www.sectei.cdmx.gob.mx/administracion">Administración</a></li>
+        </ul>
+      </div>
+
+      <!-- Columna 3: Sitios relacionados (agrega links según el proyecto) -->
+      <div class="footer__relacionados">
+        <h3 class="footer__titulo-seccion">Sitios relacionados</h3>
+        <ul>
+          <li><a href="https://www.sectei.cdmx.gob.mx" target="_blank" rel="noopener">SECTEI</a></li>
+          <li><a href="https://www.cdmx.gob.mx" target="_blank" rel="noopener">Ciudad de México</a></li>
+          <li><a href="https://datos.cdmx.gob.mx" target="_blank" rel="noopener">Datos Abiertos CDMX</a></li>
+        </ul>
+      </div>
+
+      <!-- Columna 4: Banners de portales (reemplaza según el proyecto) -->
+      <div class="footer__banners">
+        <a href="https://datos.cdmx.gob.mx/" target="_blank" rel="noopener" class="footer__banner-item">
+          <img src="https://www.sectei.cdmx.gob.mx/storage/app/uploads/public/5cc/0fb/dac/5cc0fbdac40e6023081614.png"
+               alt="Portal de Datos Abiertos CDMX"
+               onerror="this.parentElement.classList.add('footer__banner-placeholder')">
+        </a>
+        <a href="https://www.tianguisdigital.cdmx.gob.mx/" target="_blank" rel="noopener" class="footer__banner-item">
+          <img src="https://www.sectei.cdmx.gob.mx/storage/app/uploads/public/5dc/9f6/ac0/5dc9f6ac0c0f2265398862.png"
+               alt="Tianguis Digital"
+               onerror="this.parentElement.classList.add('footer__banner-placeholder')">
+        </a>
+        <!-- <a href="#" class="footer__banner-item footer__banner-placeholder" aria-label="Banner adicional">
+          Banner adicional
+        </a> -->
+      </div>
+
+    </div>
+
+    <!-- Barra legal inferior -->
+    <div class="footer__legal">
+      <span>CMS CDMX v2.8.0 &copy; 2026</span>
+      <a href="https://www.sectei.cdmx.gob.mx/terminos-y-condiciones" target="_blank" rel="noopener">
+        Términos y Condiciones
+      </a>
+      <a href="https://www.sectei.cdmx.gob.mx/terminos-y-condiciones#Datos-personales" target="_blank" rel="noopener">
+        Política de privacidad
+      </a>
+      <a href="http://www.cdmx.gob.mx/lgacdmx" target="_blank" rel="noopener">
+        Licencia de Gobierno Abierto CDMX
+      </a>
+    </div>
+
   </footer>
+
+  <!-- Elementos decorativos institucionales CDMX -->
+  <div id="absolute-footer" aria-hidden="true">
+    <div class="footer-dec footer-dec--izq">
+      <img src="https://cdn.cdmx.gob.mx/assets/cdmx-footer-image-left.svg"
+           alt="" onerror="this.style.display='none'">
+    </div>
+    <div class="footer-dec footer-dec--der">
+      <img src="https://cdn.cdmx.gob.mx/assets/cdmx-footer-image-right.svg"
+           alt="" onerror="this.style.display='none'">
+    </div>
+  </div>
   <!-- =============================================================== -->
 
 </body>
